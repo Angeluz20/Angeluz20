@@ -1,21 +1,32 @@
-### Olá, Eu sou o Estevao Angeluz 🐨,
-Estudante de Ciência da Computação e apaixonado por programação. 
+# Estêvão Angeluz
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/angeluzj27/)	
+**Desenvolvedor Full Stack** · Web, Mobile, Smart TV e Sistemas · Manaus, Brasil
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/est%C3%AAv%C3%A3o-a-11268910b/)	
+Entrego software de ponta a ponta, da interface na TV ao backend em produção.
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Angeluz20&show_icons=true&theme=dracula)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-111111?style=for-the-badge&logo=githubpages&logoColor=white)](https://angeluz20.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/est%C3%AAv%C3%A3o-a-11268910b/)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:estevao.silva015@gmail.com)
 
-### Tecnologias
-<div style="display: inline_block"><br/>
-<img alin='center' alt='html5' src='https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white'/>
+## Projetos em destaque
 
-<img alin='center' alt='js' src='https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black'/>
+| Projeto | O que é | Stack |
+|---|---|---|
+| [Mostra](https://github.com/Angeluz20/Mostra) | Envia vídeos do celular para a Android TV pela rede local, sem conta e sem nuvem | Kotlin, Compose, Media3 |
+| [Monolith TV](https://github.com/Angeluz20/MonolithTV) | Launcher minimalista para Android TV, navegável por controle remoto | Kotlin, Compose for TV |
+| [Exploratory Charter](https://github.com/Angeluz20/exploratory-charter) · [demo](https://angeluz20.github.io/exploratory-charter/?demo=1) | Testes exploratórios com envio de bugs ao Azure DevOps ou Jira | React, Vite |
 
-<img alin='center' alt='css' src='https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white'/>
+## Tecnologias
 
-<img alin='center' alt='rn' src='https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB'/>
-</div>
-	
-	
+**Mobile e TV:** Kotlin, Jetpack Compose, React Native
+**Web:** React, Next.js, TypeScript
+**Backend e dados:** Node.js, NestJS, PostgreSQL, SQL Server, MySQL
+**DevOps:** Docker, CI/CD, Linux
+**IA:** LLMs, voz (STT/TTS), Claude Code, MCP
+
+## Certificações
+
+- [AWS Cloud Quest: Cloud Practitioner](https://www.credly.com/badges/660e7a2d-7c45-43a7-b99b-845d17d8b0cb/linked_in_profile)
+- [AWS Partner: Cloud Economics Essentials](https://www.credly.com/badges/90ee05a9-bf71-4d97-82b6-cea34513b0a1/linked_in_profile)
+- [Anthropic: Claude Code in Action](https://verify.skilljar.com/c/wwuawe56j4mb)
+- [Anthropic: Introduction to Model Context Protocol](https://verify.skilljar.com/c/fiozju3seu4f)
