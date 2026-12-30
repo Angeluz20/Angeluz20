@@ -30,3 +30,10 @@ Entrego software de ponta a ponta, da interface na TV ao backend em produção.
 - [AWS Partner: Cloud Economics Essentials](https://www.credly.com/badges/90ee05a9-bf71-4d97-82b6-cea34513b0a1/linked_in_profile)
 - [Anthropic: Claude Code in Action](https://verify.skilljar.com/c/wwuawe56j4mb)
 - [Anthropic: Introduction to Model Context Protocol](https://verify.skilljar.com/c/fiozju3seu4f)
+
+## Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Angeluz20/Angeluz20/output/snake-dark.svg">
+  <img alt="Cobrinha percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/Angeluz20/Angeluz20/output/snake.svg">
+</picture>
